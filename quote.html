@@ -17,22 +17,17 @@
 <body class="bg-gray-50 min-h-screen">
 
     <div class="container mx-auto max-w-2xl p-4 sm:p-8">
-        <!-- Web3Forms API 연동 -->
         <form action="https://api.web3forms.com/submit" method="POST" class="bg-white p-6 sm:p-8 rounded-2xl shadow-lg border border-gray-200" onsubmit="return validateForm()">
             
-            <!-- [중요] 발급받은 Access Key 적용 -->
             <input type="hidden" name="access_key" value="25ac79d0-eae3-488b-9b06-29dc068eb54a">
             
-            <!-- 신청 완료 후 이동할 페이지 경로 -->
-            <!-- [주의] 실제 서버에 파일이 위치할 주소와 정확히 일치해야 합니다. -->
-            <input type="hidden" name="redirect" value="https://mainkoscan.github.io/mainko-quote/thank-you.html">
+            <input type="hidden" name="redirect" value="https://mainkoapp.github.io/flowstatetimer_Web3Forms/thank-you.html">
             
             <input type="hidden" name="subject" value="[라이선스 구매] 신규 신청이 접수되었습니다.">
             <input type="hidden" name="from_name" value="MAINKO 라이선스 신청">
 
             <h2 class="text-3xl font-bold text-gray-800 border-b pb-4 mb-6 text-center">라이선스 구매 신청</h2>
 
-            <!-- 계좌 정보 안내 -->
             <div class="bg-blue-50 border border-blue-200 rounded-xl p-6 mb-8 text-center relative overflow-hidden">
                 <div class="absolute top-0 right-0 -mt-2 -mr-2 w-16 h-16 bg-blue-200 rounded-full opacity-50 blur-xl"></div>
                 <h3 class="text-lg font-bold text-blue-800 mb-2">무통장 입금 안내</h3>
@@ -48,7 +43,6 @@
                 </p>
             </div>
 
-            <!-- 신청자 정보 입력 -->
             <div class="space-y-5 mb-8 border-b pb-8">
                 <h3 class="text-xl font-bold text-gray-800 flex items-center">
                     <svg class="w-5 h-5 mr-2 text-blue-600" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M16 7a4 4 0 11-8 0 4 4 0 018 0zM12 14a7 7 0 00-7 7h14a7 7 0 00-7-7z"></path></svg>
@@ -82,7 +76,6 @@
                 </div>
             </div>
 
-            <!-- 결제 금액 안내 (추가됨) -->
             <div class="bg-gray-50 border border-gray-200 rounded-xl p-6 mb-8 text-center">
                 <p class="text-gray-500 font-medium mb-2">입금하실 총 결제 금액</p>
                 <div class="text-4xl font-extrabold text-blue-600 tracking-tight">
@@ -90,7 +83,6 @@
                 </div>
             </div>
 
-            <!-- 현금 영수증 신청 섹션 -->
             <div class="mb-8 p-5 bg-gray-50 rounded-xl border border-gray-200">
                 <label class="inline-flex items-center cursor-pointer w-full">
                     <input type="checkbox" id="cashReceiptCheck" name="현금영수증_신청여부" value="신청" class="h-5 w-5 text-blue-600 border-gray-300 rounded focus:ring-blue-500" onchange="toggleCashReceipt()">
@@ -114,7 +106,6 @@
                 </div>
             </div>
 
-            <!-- 약관 동의 -->
             <div class="mt-6 mb-8 bg-gray-50 p-5 rounded-xl border border-gray-200">
                 <h3 class="text-md font-bold text-gray-800 mb-4 border-b pb-2 flex items-center">
                     <svg class="w-5 h-5 mr-2 text-gray-600" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"></path></svg>
